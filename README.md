@@ -15,7 +15,7 @@ FlexUni is a multi-university student ecosystem for study, opportunities, market
 1. Install Node.js 22.13+.
 2. `npm install`
 3. Copy `.env.example` to `.env` and add your Supabase project URL + publishable key.
-4. Run `supabase/schema.sql` in the Supabase SQL editor.
+4. Run the root-level `schema.sql` in the Supabase SQL editor.
 5. `npx expo start`
 
 ## Production
@@ -30,7 +30,7 @@ Google Play new-app submissions from Aug 31 2026 require Android 16/API 36+.
 - Data access helpers for opportunities, listings and communities.
 - GitHub Actions typecheck workflow.
 
-Before launch: run `supabase/schema.sql` then `supabase/seed.sql`, configure `.env`, install dependencies and test on physical Android/iOS devices.
+Before launch: run `schema.sql` then `seed.sql` from the repository root in the Supabase SQL editor, configure `.env`, install dependencies and test on physical Android/iOS devices.
 
 ## Functional v2
 - Core navigation screens: Schedule, Messages, Profile and Campus Services.
@@ -41,3 +41,7 @@ Before launch: run `supabase/schema.sql` then `supabase/seed.sql`, configure `.e
 
 ## Web / PWA
 FlexUni can be launched as a mobile-first web app/PWA without requiring Play Store or App Store publication. See `WEB_LAUNCH.md`.
+
+## Contributing
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Use the GitHub issue templates to report bugs or propose features. For security concerns, see [SECURITY.md](SECURITY.md).
