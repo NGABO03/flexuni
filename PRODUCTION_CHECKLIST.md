@@ -12,7 +12,7 @@
 
 ## Still required before public launch
 1. Create a production Supabase project.
-2. Run `supabase/schema.sql` and `supabase/seed.sql`.
+2. Run `schema.sql` and `seed.sql`.
 3. Review and complete RLS policies for every table.
 4. Add production university/admin management.
 5. Connect all list/detail/create/edit/delete UI actions to Supabase.
